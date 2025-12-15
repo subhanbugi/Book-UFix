@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox spacing="15.0" style="-fx-padding: 20; -fx-background-color: white; -fx-border-color: #3f51b5; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;" prefWidth="450.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="booku.ui.controller.PopUpTambahBukuController">
+   <children>
+      <Label text="Tawarkan Buku Baru" style="-fx-font-weight: bold; -fx-font-size: 20;" textFill="#3f51b5" />
+      <Label text="Lengkapi detail buku agar mudah ditemukan peminjam." textFill="#757575" style="-fx-font-size: 12;" />
+      <Separator />
+      
+      <VBox spacing="5.0">
+         <Label text="Judul Buku *" style="-fx-font-weight: bold;" />
+         <TextField fx:id="txtJudul" promptText="Contoh: Pemrograman Java untuk Pemula" />
+      </VBox>
+
+      <VBox spacing="5.0">
+         <Label text="Penulis *" style="-fx-font-weight: bold;" />
+         <TextField fx:id="txtPenulis" promptText="Nama lengkap penulis" />
+      </VBox>
+
+      <HBox spacing="15.0">
+         <children>
+            <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+               <Label text="ISBN" style="-fx-font-weight: bold;" />
+               <TextField fx:id="txtISBN" promptText="978-602-..." />
+            </VBox>
+            <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+               <Label text="Penerbit" style="-fx-font-weight: bold;" />
+               <TextField fx:id="txtPenerbit" promptText="Nama Penerbit" />
+            </VBox>
+         </children>
+      </HBox>
+
+      <HBox spacing="15.0">
+         <children>
+            <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+               <Label text="Poin per Hari *" style="-fx-font-weight: bold;" />
+               <TextField fx:id="txtPoin" promptText="Contoh: 15" />
+            </VBox>
+            <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+               <Label text="Kondisi Buku *" style="-fx-font-weight: bold;" />
+               <ComboBox fx:id="cbKondisi" prefWidth="250.0" promptText="Pilih Kondisi" />
+            </VBox>
+         </children>
+      </HBox>
+
+      <VBox spacing="5.0">
+         <Label text="Deskripsi Singkat" style="-fx-font-weight: bold;" />
+         <TextArea fx:id="txtDeskripsi" prefHeight="80.0" promptText="Ceritakan tentang buku ini (sinopsis atau catatan tambahan)..." wrapText="true" />
+      </VBox>
+
+      <Label text="* Wajib diisi" textFill="RED" style="-fx-font-size: 10;" />
+
+      <HBox alignment="CENTER_RIGHT" spacing="15.0" style="-fx-padding: 10 0 0 0;">
+         <children>
+            <Button onAction="#handleBatal" prefHeight="35.0" prefWidth="80.0" style="-fx-background-color: #f5f5f5; -fx-text-fill: #333; -fx-border-color: #ddd; -fx-border-radius: 5; -fx-cursor: hand;" text="Batal" />
+            <Button onAction="#handleSimpan" prefHeight="35.0" prefWidth="160.0" style="-fx-background-color: #3f51b5; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" text="Simpan Penawaran" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
